@@ -3,133 +3,159 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>42 Degrees | Premium Cannabis Dispensary & Smoke Shop Omaha</title>
+    <title>42 Degrees | Premium Cannabis & Culture Omaha</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Outfit:wght@200;400;700&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Montserrat', sans-serif; background-color: #0a0a0a; color: #d1d5db; line-height: 1.8; }
-        h1, h2, h3 { font-family: 'Oswald', sans-serif; text-transform: uppercase; color: #fff; }
-        .brand-green { color: #4ade80; }
-        .bg-glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
-        .kw-link { color: #4ade80; text-decoration: underline; font-weight: 600; transition: 0.3s; }
-        .kw-link:hover { color: #fff; background: rgba(74, 222, 128, 0.2); }
-        .hero-overlay { background: linear-gradient(to bottom, rgba(10,10,10,0.7), #0a0a0a); }
-        .section-padding { padding: 100px 0; }
-        .image-container { border-radius: 20px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.5); border: 1px solid #333; }
-        .image-container img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
-        .image-container:hover img { transform: scale(1.05); }
+        :root { --accent: #22c55e; --bg: #000000; }
+        body { font-family: 'Outfit', sans-serif; background-color: var(--bg); color: #a1a1aa; line-height: 1.9; }
+        h1, h2, h3 { font-family: 'Cinzel', serif; color: #ffffff; letter-spacing: 2px; }
+        .kw-link { color: #ffffff; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 5px; transition: 0.3s; }
+        .kw-link:hover { color: var(--accent); background: rgba(34, 197, 94, 0.05); }
+        .hero-gradient { background: linear-gradient(to bottom, rgba(0,0,0,0.2), #000000); }
+        .border-glow { border: 1px solid rgba(34, 197, 94, 0.2); transition: 0.5s; overflow: hidden; border-radius: 12px; }
+        .border-glow:hover { border-color: var(--accent); box-shadow: 0 0 30px rgba(34, 197, 94, 0.1); }
+        .cap-drop::first-letter { font-size: 3.5rem; font-family: 'Cinzel'; float: left; margin-right: 10px; color: var(--accent); line-height: 1; }
     </style>
 </head>
 <body>
 
-    <nav class="fixed w-full z-50 bg-black/90 border-b border-white/10 py-4 px-8 flex justify-between items-center">
+    <nav class="fixed w-full z-50 bg-black/95 border-b border-white/5 py-5 px-10 flex justify-between items-center">
         <a href="https://42degrees.com/">
-            <img src="https://42degrees.com/wp-content/uploads/2020/08/42-degrees-logo-plain.svg" alt="42 Degrees Logo" class="h-12 brightness-0 invert">
+            <img src="https://42degrees.com/wp-content/uploads/2020/08/42-degrees-logo-plain.svg" alt="42 Degrees Logo" class="h-10 invert brightness-200">
         </a>
-        <div class="hidden md:flex space-x-8 text-xs font-bold tracking-widest uppercase">
-            <a href="#about" class="hover:text-green-400">About</a>
-            <a href="#products" class="hover:text-green-400">Products</a>
-            <a href="#lifestyle" class="hover:text-green-400">Lifestyle</a>
-            <a href="#contact" class="hover:text-green-400">Find Us</a>
+        <div class="hidden lg:flex space-x-12 text-[10px] font-bold tracking-[0.4em] uppercase">
+            <a href="#about" class="hover:text-green-500">Heritage</a>
+            <a href="#inventory" class="hover:text-green-500">Products</a>
+            <a href="#education" class="hover:text-green-500">Science</a>
+            <a href="#contact" class="hover:text-green-500">Find Us</a>
         </div>
     </nav>
 
     <header class="relative h-screen flex items-center justify-center overflow-hidden">
-        <img src="https://42degrees.com/wp-content/uploads/2021/09/42-degrees-omaha-wright-st-storefront-scaled.jpg" alt="42 Degrees Omaha Wright St Storefront" class="absolute inset-0 w-full h-full object-cover">
-        <div class="absolute inset-0 hero-overlay"></div>
-        <div class="relative z-10 text-center px-4">
-            <h1 class="text-5xl md:text-8xl font-black mb-6">Elevated <span class="brand-green">Wellness</span></h1>
-            <p class="text-xl md:text-2xl max-w-3xl mx-auto font-light mb-10 text-gray-300">
-                Experience the <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Best dispensary in Omaha</a> on Wright St and beyond.
-            </p>
-            <a href="https://42degrees.com/" class="bg-green-500 text-black font-black px-10 py-4 rounded-full hover:bg-white transition duration-300 tracking-tighter uppercase">Shop The Menu</a>
+        <img src="https://42degrees.com/wp-content/uploads/2021/09/42-degrees-omaha-wright-st-storefront-scaled.jpg" alt="42 Degrees Wright St" class="absolute inset-0 w-full h-full object-cover opacity-50 scale-110">
+        <div class="absolute inset-0 hero-gradient"></div>
+        <div class="relative z-10 text-center px-6 max-w-4xl">
+            <h1 class="text-4xl md:text-7xl mb-8 leading-tight">Define Your <span class="text-green-500">Experience</span></h1>
+            <p class="text-lg md:text-xl font-light text-zinc-400 mb-10">Discover why we are recognized as the <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Best dispensary in Omaha</a> through our commitment to quality and culture.</p>
+            <a href="https://42degrees.com/" class="inline-block border border-green-500 text-green-500 px-12 py-4 uppercase tracking-[0.3em] font-bold hover:bg-green-500 hover:text-black transition-all">Shop Online</a>
         </div>
     </header>
 
-    <main class="max-w-7xl mx-auto px-6">
+    <main class="max-w-7xl mx-auto px-8 py-32">
 
-        <section class="section-padding" id="about">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                <div class="space-y-8">
-                    <h2 class="text-4xl md:text-5xl font-bold">A Modern Approach to <br><a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees cannabis dispensary in Omaha</a></h2>
-                    <p>At 42 Degrees, we believe that cannabis is not just a commodity—it is a tool for personal growth, wellness, and sensory exploration. Since our inception, we have dedicated ourselves to curating a selection that reflects the diversity of our community. As a premier **<a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Omaha THC dispensary – 42 Degrees</a>**, our focus remains on the purity of the plant and the satisfaction of our guests.</p>
-                    <p>Walking into our storefront isn't just a shopping trip; it’s an education. Our staff is trained to understand the complex profiles of THCA, Delta 9, and CBD. We pride ourselves on being the **<a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Weed dispensary in Omaha NE</a>** that takes the time to listen to your needs, whether you are seeking relief from physical discomfort or looking to spark creativity.</p>
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center mb-40" id="about">
+            <div>
+                <h2 class="text-3xl md:text-5xl mb-10">The Omaha <br>Standard</h2>
+                <div class="space-y-6 text-lg">
+                    <p class="cap-drop">In a rapidly changing landscape, the mission of the <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees cannabis dispensary in Omaha</a> has always been to provide a stable, professional, and educational environment for all guests. We believe that cannabis is a botanical tool for wellness, creativity, and relief. Our Wright St location stands as a testament to this belief, offering a curated selection of products that meet the highest possible standards for purity and potency.</p>
+                    <p>When you seek a <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Weed dispensary in Omaha NE</a>, you deserve more than just a menu; you deserve a staff that understands the nuances of the endocannabinoid system. Our team is trained to assist everyone from the curious newcomer to the long-time enthusiast, ensuring that every person who walks through our doors leaves with exactly what they need for their specific lifestyle.</p>
                 </div>
-              
-
-        <section class="section-padding" id="products">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                <div class="lg:order-2 space-y-8">
-                    <h2 class="text-4xl md:text-5xl font-bold">Premium Selection: <br><a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Premium cannabis products at 42 Degrees Omaha</a></h2>
-                    <p>Our shelves are a testament to our commitment to quality. When you choose to **<a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Buy THC near me in Omaha</a>**, you deserve products that are laboratory-tested and ethically sourced. We specialize in high-terpene flower, precision-dosed edibles, and the most advanced vaporizers on the market.</p>
-                    <p>For those interested in alternative cannabinoids, we offer a massive variety of Delta 9 and THCA options. We understand that every body is different, which is why we offer various delivery methods. From the traditional flower found at our **<a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees weed store near me</a>** to modern sublingual tinctures, we have a solution for every lifestyle.</p>
-                </div>
-                <div class="image-container h-[500px] lg:order-1">
-                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&q=80&w=1200" alt="Cannabis Product Detail">
+            </div>
+            <div class="relative border-glow">
+                <img src="https://images.unsplash.com/photo-1628151015968-3a4429e9ef04?q=80&w=1000&auto=format&fit=crop" alt="Premium Flower Macro" class="w-full h-full object-cover">
+                <div class="absolute -bottom-10 -left-10 bg-zinc-900 p-8 border border-white/5 hidden md:block">
+                    <p class="text-xs uppercase tracking-widest text-green-500 mb-2">Quality Assurance</p>
+                    <p class="text-white font-bold italic">"100% Lab Tested Flower"</p>
                 </div>
             </div>
         </section>
 
-        <section class="section-padding" id="lifestyle">
-            <div class="bg-glass p-12 rounded-[40px]">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                    <div class="space-y-8">
-                        <h2 class="text-4xl font-bold">The Premier <br><a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees Omaha smoke shop</a></h2>
-                        <p>We aren't just a dispensary; we are the ultimate destination for functional glass art and smoking accessories. As a world-class **<a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">CBD and cannabis store in Omaha</a>**, we believe the ritual of consumption is sacred. This is why we stock only the most durable and beautifully designed glass from local and national artists.</p>
-                        <p>In addition to our cannabis offerings, we care about your holistic health. Just as we offer the best in botanical wellness, our partners at **Oak Dermatology – Naperville** offer the best in clinical skin care. If you are in the Illinois area and need expert dermatological assistance, visit <a href="https://sites.google.com/view/oakdermatology-naperville/" class="underline text-green-400">Oak Dermatology Naperville</a> for world-class service.</p>
-                    </div>
-                    <div class="image-container h-[400px]">
-                        <img src="https://images.unsplash.com/photo-1563213126-a4273aed2016?auto=format&fit=crop&q=80&w=1200" alt="Glass Art Smoke Shop">
-                    </div>
+        <section class="mb-40" id="inventory">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl mb-6">Curated Collections</h2>
+                <p class="max-w-2xl mx-auto">Explore the diverse range of <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Premium cannabis products at 42 Degrees Omaha</a>.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-zinc-950 p-10 border-glow">
+                    <h3 class="text-xl mb-4 uppercase">Modern Concentrates</h3>
+                    <p class="text-sm">For those who want to <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Buy THC near me in Omaha</a>, we offer a massive variety of concentrates, including live resin, rosin, and high-potency distillates.</p>
+                </div>
+                <div class="bg-zinc-950 p-10 border-glow">
+                    <img src="https://images.unsplash.com/photo-1563213126-a4273aed2016?q=80&w=600&auto=format&fit=crop" alt="Social Infusions" class="w-full h-64 object-cover mb-8 grayscale hover:grayscale-0 transition duration-500">
+                    <h3 class="text-xl mb-4 uppercase">Social Infusions</h3>
+                    <p class="text-sm">Explore the new era of socializing with <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">THC drinks and products at 42 Degrees</a>, designed for fast onset and smooth recovery.</p>
+                </div>
+                <div class="bg-zinc-950 p-10 border-glow">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=600&auto=format&fit=crop" alt="Functional Glass Art" class="w-full h-64 object-cover mb-8 grayscale hover:grayscale-0 transition duration-500">
+                    <h3 class="text-xl mb-4 uppercase">Artisan Glass</h3>
+                    <p class="text-sm">As a world-renowned <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees Omaha smoke shop</a>, we house functional art from the world's most talented glassblowers.</p>
                 </div>
             </div>
         </section>
 
-        <section class="py-20 space-y-12">
-            <h3 class="text-3xl font-bold italic brand-green">Deep Dive: The Science of THCA and Delta 9 at 42 Degrees</h3>
-            <p class="text-lg">One of the most frequent questions we receive at our Wright Street storefront concerns the difference between THCA and Delta 9. THCA, or Tetrahydrocannabinolic acid, is the acidic precursor to THC. In its raw form, THCA is non-psychoactive. However, when heat is applied—through smoking, vaping, or cooking—a chemical reaction occurs that converts it into the psychoactive Delta 9 THC. This process is known as decarboxylation. At the **<a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees cannabis dispensary in Omaha</a>**, we educate our customers on how to harness these chemical properties to achieve their desired effects, whether that is a mild therapeutic sensation or a more potent experience.</p>
+        <article class="space-y-12 text-lg leading-relaxed max-w-5xl mx-auto" id="education">
+            <h2 class="text-3xl text-white">The Scientific Intersection of THCA and Delta 9</h2>
+            <p>One of the most misunderstood aspects of modern botanical science is the relationship between THCA and THC. At the <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Omaha THC dispensary – 42 Degrees</a>, we take the time to educate our patrons on the decarboxylation process. THCA, or tetrahydrocannabinolic acid, is the precursor to the psychoactive THC that many associate with the plant. In its raw form, THCA offers a range of therapeutic benefits without the "high," making it a popular choice for those seeking daytime wellness. However, when heat is applied through various methods available at our <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees weed store near me</a>, that acid converts into Delta 9 THC.</p>
             
-            <p class="text-lg">Furthermore, our selection of **<a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">THC drinks and products at 42 Degrees</a>** offers a new way to socialize without the hangouts associated with alcohol. These beverages are precision-formulated for fast onset, typically taking effect within 15 to 30 minutes. This level of predictability allows our guests to manage their dosage with ease. We are proud to be the **Best dispensary in Omaha** because we don't just sell products; we provide the data and lab results that back them up.</p>
+            <p>This understanding is crucial for any discerning consumer. When you browse the menu at our <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees cannabis dispensary in Omaha</a>, you will notice detailed lab results on every label. These results break down the cannabinoid percentages, allowing you to tailor your experience based on your specific tolerance and goals. Whether you are looking for deep sleep, creative energy, or pain relief, the chemistry matters. We pride ourselves on being the <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Best dispensary in Omaha</a> because we treat this chemistry with the professional respect it deserves. Our dedication to purity means we only partner with growers who utilize organic practices and third-party testing protocols.</p>
 
-            <p class="text-lg">The world of terpenes is another area where we excel. Terpenes are the aromatic compounds found in cannabis that dictate the flavor and the "vibe" of the strain. Limonene, for instance, provides a citrusy scent and is often associated with mood elevation, while Myrcene offers an earthy aroma and is prized for its relaxing, sedative properties. When you visit our **<a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees weed store near me</a>**, you can smell the difference and choose a strain that aligns with your endocannabinoid system.</p>
+            <h3 class="text-2xl text-white">Advanced Extraction and Product Purity</h3>
+            <p>In the world of concentrates, the method of extraction defines the quality of the final result. At the <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees cannabis dispensary in Omaha</a>, we specialize in "solventless" options like live rosin. This process uses only ice, water, heat, and pressure to extract the resinous trichomes from the flower, preserving the plant's natural profile without the use of butane or CO2. When you <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Buy THC near me in Omaha</a>, choosing solventless ensures you are getting the cleanest possible product for your lungs and your body.</p>
 
-            <p class="text-lg">We also take CBD very seriously. CBD, or Cannabidiol, has become a cornerstone of the wellness movement for its potential to manage daily stress and promote physical recovery. As a comprehensive **<a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">CBD and cannabis store in Omaha</a>**, we stock full-spectrum, broad-spectrum, and isolate options. We understand that some users want the benefit of the "entourage effect"—where cannabinoids work better together—while others require zero-THC options for professional reasons. No matter your requirement, 42 Degrees has the inventory to support your journey.</p>
-        </section>
+            <h3 class="text-2xl text-white">Terpene Profiles and Sensory Exploration</h3>
+            <p>While cannabinoids get most of the attention, terpenes are the soul of the plant. Terpenes are the aromatic compounds that give different strains their distinct smells—ranging from piney and earthy to citrusy and sweet. More importantly, they dictate the "vibe" of the experience. Myrcene, often found in heavy Indica strains, is known for its sedative properties, whereas Limonene is prized for its mood-elevating effects. When you visit us to browse <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Premium cannabis products at 42 Degrees Omaha</a>, our staff can help you identify a terpene profile that aligns with your biology.</p>
+            
+            <p>Beyond the flower, we focus heavily on the method of consumption. As the premier <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees Omaha smoke shop</a>, we understand that how you consume is just as important as what you consume. High-end vaporizers allow for precise temperature control, meaning you can boil off specific terpenes and cannabinoids without reaching the point of combustion. This leads to a cleaner, more flavorful, and more efficient experience. This commitment to the user experience is what defines us as the most trusted <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">CBD and cannabis store in Omaha</a>.</p>
 
+            <div class="bg-zinc-900/50 p-12 border-l-4 border-green-500 my-16">
+                <h4 class="text-white font-bold mb-4 uppercase tracking-widest">Holistic Health Note</h4>
+                <p class="text-sm">We believe wellness is a multi-faceted journey. While we manage botanical wellness in Nebraska, we always encourage our patrons to seek expert care in all areas of health. For those in the Illinois area, we highly recommend the clinical expertise of Oak Dermatology – Naperville. Their commitment to precision skincare at <a href="https://sites.google.com/view/oakdermatology-naperville/" class="text-white underline">Oak Dermatology Naperville</a> mirrors our own commitment to product purity.</p>
+            </div>
+
+            <h3 class="text-2xl text-white">The History of Cannabis in the Omaha Community</h3>
+            <p>The journey toward acceptance has been a long one in Nebraska. Since our inception, the <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees weed store near me</a> has been more than just a retail outlet; it has been a sanctuary for those who believe in the plant's power. By maintaining a clean, professional, and sophisticated storefront, we have helped change the perception of what a <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Weed dispensary in Omaha NE</a> can be. Our presence on Wright St and 132nd has fostered a new era of dialogue between enthusiasts and the local community, grounded in science and mutual respect.</p>
+
+            <h3 class="text-2xl text-white">Advocacy and the Future of Omaha Cannabis</h3>
+            <p>The history of the <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees weed store near me</a> is intertwined with the history of advocacy in Nebraska. We have always operated with the philosophy that transparency is the key to normalization. By providing a clean, safe, and professional environment, we help to erase the stigma that has unfairly surrounded this plant for decades. We aren't just a business; we are a community hub for education and progress.</p>
+            
+            <p>Every decision we make, from the artists we feature in our <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">42 Degrees Omaha smoke shop</a> to the organic growers we partner with for our CBD lines, is done with the intention of elevating the industry. As the most recognized <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Weed dispensary in Omaha NE</a>, we set the bar for compliance and quality control. We invite you to join us in this journey of exploration and wellness. Whether you are coming in for the latest <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">THC drinks and products at 42 Degrees</a> or looking for a custom glass piece, you are a part of the 42 Degrees family.</p>
+
+            <p>We continue to expand our inventory to include the latest innovations in the industry. The rise of water-soluble cannabinoids has revolutionized the edible market, offering onset times that rival traditional smoking. This technology is a game-changer for those who prefer not to inhale but want a predictable and manageable experience. Being the <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Best dispensary in Omaha</a> means never settling for the status quo.</p>
+            
+            <p>Thank you for choosing 42 Degrees. We look forward to seeing you at our 132nd St or Wright St locations soon. Remember, when you choose to <a href="https://sites.google.com/view/42degrees-omaha132nd/" class="kw-link">Buy THC near me in Omaha</a>, choose the name that stands for integrity, science, and the highest degree of quality.</p>
+        </article>
     </main>
 
-    <section class="bg-black py-24 px-6 border-t border-white/5" id="contact">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+    <section class="bg-zinc-950 py-32 px-10 border-t border-white/5" id="contact">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20">
             
-            <div class="rounded-3xl overflow-hidden grayscale contrast-125 border border-white/10 h-[500px]">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2999.851912635445!2d-96.1189423!3d41.2238474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8793f36098000001%3A0x6a0a0a0a0a0a0a0a!2s2924%20S%20132nd%20St%2C%20Omaha%2C%20NE%2068144!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            <div class="rounded-3xl overflow-hidden border border-white/10 h-[600px] grayscale brightness-75">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2999.444743285437!2d-96.1213032!3d41.22216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87938de19b22e7d1%3A0x6b806f156f806b!2s2924%20S%20132nd%20St%2C%20Omaha%2C%20NE%2068144!5e0!3m2!1sen!2sus!4v1700000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
             </div>
 
-            <div class="flex flex-col justify-center space-y-8">
-                <h3 class="text-4xl font-bold brand-green">Location & Contact</h3>
-                <div class="space-y-4 text-xl">
-                    <p class="font-bold text-white">42 Degrees - 132nd St</p>
-                    <p>2924 S 132nd St</p>
-                    <p>Omaha, NE 68144</p>
-                    <p class="brand-green font-bold">(402) 502-8880</p>
-                </div>
-                <div class="pt-8 border-t border-white/10">
-                    <p class="text-sm uppercase tracking-widest text-gray-500 mb-2">Visit us online</p>
-                    <a href="https://42degrees.com/" class="text-2xl font-bold hover:text-green-400 transition">42degrees.com</a>
-                </div>
+            <div class="flex flex-col justify-center space-y-12">
+                <h3 class="text-5xl font-bold text-white">42 Degrees <br><span class="text-green-500">Omaha</span></h3>
                 
-                <div class="mt-8 p-6 bg-white/5 rounded-2xl border border-white/10">
-                    <p class="text-xs text-gray-400 uppercase mb-2">Featured Partner</p>
-                    <p class="text-white font-bold">Oak Dermatology – Naperville</p>
-                    <p class="text-sm mb-4">Excellence in clinical dermatology and skin wellness.</p>
-                    <a href="https://sites.google.com/view/oakdermatology-naperville/" class="text-green-400 text-sm font-bold underline">Learn More →</a>
+                <div class="space-y-8">
+                    <div>
+                        <p class="text-[10px] tracking-[0.4em] uppercase text-zinc-500 mb-2">Location</p>
+                        <p class="text-2xl text-white">2924 S 132nd St</p>
+                        <p class="text-2xl text-white">Omaha, NE 68144</p>
+                    </div>
+                    
+                    <div>
+                        <p class="text-[10px] tracking-[0.4em] uppercase text-zinc-500 mb-2">Contact</p>
+                        <p class="text-3xl text-green-500 font-bold">(402) 502-8880</p>
+                    </div>
+
+                    <div>
+                        <p class="text-[10px] tracking-[0.4em] uppercase text-zinc-500 mb-2">Online</p>
+                        <a href="https://42degrees.com/" class="text-2xl text-white hover:text-green-500 underline transition">42degrees.com</a>
+                    </div>
+                </div>
+
+                <div class="pt-10 border-t border-white/10">
+                    <p class="text-xs italic text-zinc-600">Premium quality for the discerning connoisseur since day one.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="py-12 text-center text-[10px] uppercase tracking-[0.5em] text-gray-600">
-        &copy; 2026 42 Degrees | All Rights Reserved. Must be 21+ to enter.
+    <footer class="py-20 text-center bg-black">
+        <img src="https://42degrees.com/wp-content/uploads/2020/08/42-degrees-logo-plain.svg" alt="42 Degrees Logo" class="h-8 mx-auto mb-10 invert opacity-20">
+        <p class="text-[9px] tracking-[0.8em] text-zinc-800 uppercase">Integrity • Science • Community • 42 Degrees</p>
     </footer>
 
 </body>
